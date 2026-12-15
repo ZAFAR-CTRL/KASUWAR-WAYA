@@ -1,2 +1,0 @@
-# KASUWAR-WAYA
-phone marketplace
